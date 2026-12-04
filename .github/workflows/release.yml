@@ -30,7 +30,7 @@ jobs:
 
       # Setup pnpm and Node.js using versions consistent with your ci.yml
       - name: Setup pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4
 
       - name: Setup Node.js environment
         uses: actions/setup-node@v4
@@ -43,7 +43,7 @@ jobs:
 
       - name: Create Release Pull Request or Publish to npm
         id: changesets # Give the step an ID to potentially reference outputs
-        uses: changesets/action@v1
+        uses: changesets/action@a45c4d594aa4e2c509dc14a9f2b3b67ba3780d0d # v1
         with:
           # The command to run for publishing. It matches your root package.json script.
           publish: pnpm run release
